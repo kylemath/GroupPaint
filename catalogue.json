@@ -1,0 +1,11 @@
+{
+  "id": "groupPaint",
+  "title": "GroupPaint",
+  "oneLiner": "I web app example to make an IP based group paint app on web",
+  "demoUrl": "https://github.com/kylemath/GroupPaint",
+  "screenshot": "https://raw.githubusercontent.com/kylemath/GroupPaint/main/screenshot.png",
+  "kind": "project",
+  "categories": ["paint", "web", "paint", "art"],
+  "tags": ["paint", "web", "art"],
+  "status": "published"
+}
